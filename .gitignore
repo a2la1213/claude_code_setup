@@ -1,0 +1,24 @@
+# Données personnelles / lourdes — ne JAMAIS committer
+data/
+dataset/
+eval/data/
+eval/queries.jsonl
+eval/queries_heldout.jsonl
+*.db
+*.db-wal
+*.db-shm
+*.bak-*
+
+# Environnements & caches
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+node_modules/
+
+# Sorties locales
+eval/scorecard.json
+*.log
+
+# macOS
+.DS_Store

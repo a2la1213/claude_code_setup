@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<!-- Daemon always-on d'Anamnèse (réflexion périodique + notifications).
+     launchd n'expanse PAS $HOME : remplacez $HOME/path/to/anamnese par le
+     chemin ABSOLU de votre installation, puis :
+       cp com.anamnese.daemon.plist ~/Library/LaunchAgents/
+       launchctl load ~/Library/LaunchAgents/com.anamnese.daemon.plist -->
+<plist version="1.0">
+<dict>
+  <key>Label</key><string>com.anamnese.daemon</string>
+  <key>ProgramArguments</key>
+  <array>
+    <string>/usr/bin/caffeinate</string>
+    <string>-s</string>
+    <string>$HOME/path/to/anamnese/.venv/bin/python</string>
+    <string>$HOME/path/to/anamnese/daemon.py</string>
+  </array>
+  <key>RunAtLoad</key><true/>
+  <key>KeepAlive</key><true/>
+  <key>StandardOutPath</key><string>$HOME/path/to/anamnese/data/daemon.log</string>
+  <key>StandardErrorPath</key><string>$HOME/path/to/anamnese/data/daemon.err</string>
+</dict>
+</plist>

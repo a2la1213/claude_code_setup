@@ -1,0 +1,2 @@
+{"query": "pourquoi avons-nous choisi SQLite plutôt qu'une base vectorielle dédiée", "expected": [12, 34], "note": "Exemple — remplacez par VOS requêtes-vérité : ids d'épisodes de VOTRE base qui répondent réellement à la question. Copier ce fichier vers eval/queries.jsonl."}
+{"query": "où en est le projet YourProject et quelle est la prochaine étape", "expected": [56, 78, 90], "note": "Exemple — une requête par ligne (JSONL), 'expected' = ids attendus dans le top-k."}
